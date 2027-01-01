@@ -1,16 +1,22 @@
-## Hi there 👋
+![IdeaForge: practical Python, AI and machine learning](banner.png)
 
-<!--
-**ideaforgeofficial/ideaforgeofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, welcome to IdeaForge
 
-Here are some ideas to get you started:
+I make practical resources that help beginners learn Python, AI and machine learning by running real code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Free library
+
+**[free-python-ai-resources](https://github.com/ideaforgeofficial/free-python-ai-resources)**: tested code with covers and GIF demos. New samples are added regularly.
+
+| Sample | What you get |
+|---|---|
+| [100 Python Snippets](https://github.com/ideaforgeofficial/free-python-ai-resources/tree/main/01-python-snippets) | Short answers to everyday tasks |
+| [10 Automation Scripts](https://github.com/ideaforgeofficial/free-python-ai-resources/tree/main/02-automation-scripts) | Safe, preview-first file tools |
+
+### Find me
+
+- [Guides on Gumroad](https://abdulahad28.gumroad.com) (paid)
+- [Articles on Dev.to](https://dev.to/ideaforge)
+- [Pins on Pinterest](https://www.pinterest.com/workinfo677/)
+
+If a sample helps you, a star helps others find it.
