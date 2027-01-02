@@ -12,6 +12,8 @@ I make practical resources that help beginners learn Python, AI and machine lear
 |---|---|
 | [100 Python Snippets](https://github.com/ideaforgeofficial/free-python-ai-resources/tree/main/01-python-snippets) | Short answers to everyday tasks |
 | [10 Automation Scripts](https://github.com/ideaforgeofficial/free-python-ai-resources/tree/main/02-automation-scripts) | Safe, preview-first file tools |
+| [50 Machine Learning Exercises](https://github.com/ideaforgeofficial/free-python-ai-resources/tree/main/03-ml-exercises) | Build the parts yourself, with answers |
+| [Search Engine in 10 Steps](https://github.com/ideaforgeofficial/free-python-ai-resources/tree/main/04-search-engine-project) | A small project from text to ranked results |
 
 ### Find me
 
